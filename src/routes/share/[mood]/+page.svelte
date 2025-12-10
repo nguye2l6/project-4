@@ -115,10 +115,6 @@
     {/if}
   </section>
 
-  <p class="disclaimer">
-    This is a prototype for a mental health–supportive interface. It doesn’t store real user accounts
-    and is not a replacement for professional help.
-  </p>
 </section>
 
 <style>

@@ -4,8 +4,8 @@
 
 <div class="app">
   <header>
-    <h1>You’re Not Alone</h1>
-    <p class="subtitle">A small space to share how you feel and see that others feel it too.</p>
+    <h1>Moodboard</h1>
+    <p class="subtitle">A small space to share how you feel</p>
   </header>
 
   <main>
