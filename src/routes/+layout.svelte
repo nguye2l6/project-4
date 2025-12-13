@@ -1,6 +1,3 @@
-<script>
-  // Simple global layout for QuietSpace / You're Not Alone
-</script>
 
 <div class="app">
   <header>
@@ -16,7 +13,7 @@
 <style>
   :global(body) {
     margin: 0;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-family: "Segoe UI", sans-serif;
     background: #f3f6fb;
     color: #1f2933;
   }

@@ -67,7 +67,6 @@
   <form class="share-card" on:submit|preventDefault={handleSubmit}>
     <label for="message">
       Want to share what you’re feeling right now?
-      <span class="optional">(1–3 sentences is plenty.)</span>
     </label>
 
     <textarea
@@ -77,7 +76,7 @@
       placeholder="For example: “I’m overwhelmed with school and I don’t want to bother anyone with it.”"
     />
 
-    <button type="submit">Share &amp; see you’re not alone</button>
+    <button type="submit">Share & see you’re not alone</button>
 
     {#if hasShared}
       <p class="after-share">
@@ -126,12 +125,7 @@
 
   .back-link {
     font-size: 0.9rem;
-    text-decoration: none;
     color: #4b5563;
-  }
-
-  .back-link:hover {
-    text-decoration: underline;
   }
 
   .mood-header {
@@ -170,13 +164,6 @@
     font-weight: 500;
   }
 
-  .optional {
-    display: block;
-    font-weight: 400;
-    font-size: 0.8rem;
-    color: #6b7280;
-    margin-top: 0.1rem;
-  }
 
   textarea {
     width: 80%;
@@ -286,10 +273,4 @@
     color: #6b7280;
   }
 
-  .disclaimer {
-    font-size: 0.75rem;
-    color: #9ca3af;
-    text-align: center;
-    margin-top: 0.5rem;
-  }
 </style>

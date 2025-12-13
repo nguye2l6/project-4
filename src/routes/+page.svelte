@@ -33,12 +33,6 @@
     font-size: 1.4rem;
   }
 
-  .hint {
-    margin: 0 0 1.5rem;
-    font-size: 0.95rem;
-    color: #6b7280;
-  }
-
   .mood-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -69,7 +63,7 @@
   }
 
   .label {
-    font-weight: 600;
+    font-weight: 700;
   }
 
   .blurb {

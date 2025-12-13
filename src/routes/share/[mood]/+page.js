@@ -2,8 +2,8 @@
 const allowedMoods = ["good", "okay", "neutral", "stressed", "low"];
 
 export function load({ params }) {
-  const raw = (params.mood || "").toLowerCase();
-  const mood = allowedMoods.includes(raw) ? raw : "neutral";
+  const unedited = (params.mood || "").toLowerCase();
+  const mood = allowedMoods.includes(unedited) ? unedited : "neutral";
 
   return { mood };
 }
